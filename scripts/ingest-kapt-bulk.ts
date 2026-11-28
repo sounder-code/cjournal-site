@@ -453,6 +453,14 @@ for (const source of feeSourceFiles) {
       heatingFeePerM2: perM2(number(row['난방비(공용)']) + number(row['난방비(전용)'])),
       hotWaterFeePerM2: perM2(number(row['급탕비(공용)']) + number(row['급탕비(전용)']))
     };
+    // K-apt supplied a negative May 2026 total for this complex. Do not
+    // publish it or overwrite a valid historical row. Accept a corrected
+    // source row automatically and leave all other validation unchanged.
+    if (code === 'A10020063' && rawMonth === '202605' &&
+      hasNegativeFeeAggregate(item.totalFeePerM2, item.commonFeePerM2)) {
+      console.warn(`K-apt 원본 이상치 제외: ${source.path} ${code} ${item.month} 총액=${item.totalFeePerM2} 공용=${item.commonFeePerM2}`);
+      continue;
+    }
     if (feeRowsByKey.has(uniqueKey) && feeSourceByKey.get(uniqueKey) !== source.path) {
       supersededFeeRows += 1;
     }
