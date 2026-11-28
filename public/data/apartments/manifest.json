@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-14T00:56:26.346Z",
-  "sourceDate": "20261113",
+  "generatedAt": "2026-11-28T03:31:37.156Z",
+  "sourceDate": "20261127",
   "source": "K-apt 주간 일괄 공개자료",
   "units": {
     "fee": "원/m2",
@@ -37,38 +37,38 @@
   ],
   "latestMonth": "2026-10",
   "stats": {
-    "basicRows": 21789,
-    "areaRows": 91624,
-    "feeRows": 191845,
-    "complexes": 21797,
-    "sourceComplexes": 21789,
+    "basicRows": 21812,
+    "areaRows": 91722,
+    "feeRows": 206051,
+    "complexes": 21821,
+    "sourceComplexes": 21812,
     "excludedInvalidRegionComplexes": 0,
-    "complexesWithArea": 21453,
-    "complexesWithFees": 21430,
+    "complexesWithArea": 21463,
+    "complexesWithFees": 21440,
     "duplicateComplexes": 0,
     "benignDuplicateComplexes": 0,
     "duplicateFeeRows": 0,
     "supersededFeeRows": 0,
     "feeSourceFiles": 1,
     "areaConflicts": 0,
-    "feeRowsWithoutArea": 1747,
-    "feeRowsWithoutComplex": 40,
+    "feeRowsWithoutArea": 1949,
+    "feeRowsWithoutComplex": 47,
     "invalidFeeMonths": 0,
-    "publishedFeeRows": 190096,
-    "publishableCandidates": 21365,
-    "freshPublishableComplexes": 21353,
-    "retainedComplexes": 12,
+    "publishedFeeRows": 204097,
+    "publishableCandidates": 21381,
+    "freshPublishableComplexes": 21367,
+    "retainedComplexes": 14,
     "publishableLimit": 9007199254740991,
-    "publishableComplexes": 21365,
-    "negativeAdjustmentValues": 1973,
+    "publishableComplexes": 21381,
+    "negativeAdjustmentValues": 2120,
     "districtFiles": 253
   },
   "index": "/data/apartments/index.json",
   "search": "/data/apartments/search.json",
   "searchMeta": {
     "file": "/data/apartments/search.json",
-    "count": 21797,
-    "withCoordinates": 21764,
+    "count": 21821,
+    "withCoordinates": 21766,
     "fields": [
       "c",
       "s",
@@ -92,14 +92,14 @@
     {
       "key": "강원",
       "name": "강원특별자치도",
-      "count": 836,
+      "count": 835,
       "withFees": 825,
       "file": "/data/apartments/regions/강원.json"
     },
     {
       "key": "경기",
       "name": "경기도",
-      "count": 5589,
+      "count": 5595,
       "withFees": 5504,
       "file": "/data/apartments/regions/경기.json"
     },
@@ -120,7 +120,7 @@
     {
       "key": "광주",
       "name": "광주광역시",
-      "count": 937,
+      "count": 938,
       "withFees": 924,
       "file": "/data/apartments/regions/광주.json"
     },
@@ -128,7 +128,7 @@
       "key": "대구",
       "name": "대구광역시",
       "count": 1177,
-      "withFees": 1153,
+      "withFees": 1155,
       "file": "/data/apartments/regions/대구.json"
     },
     {
@@ -141,15 +141,15 @@
     {
       "key": "부산",
       "name": "부산광역시",
-      "count": 1459,
+      "count": 1468,
       "withFees": 1420,
       "file": "/data/apartments/regions/부산.json"
     },
     {
       "key": "서울",
       "name": "서울특별시",
-      "count": 3200,
-      "withFees": 3120,
+      "count": 3202,
+      "withFees": 3126,
       "file": "/data/apartments/regions/서울.json"
     },
     {
@@ -162,7 +162,7 @@
     {
       "key": "울산",
       "name": "울산광역시",
-      "count": 549,
+      "count": 553,
       "withFees": 535,
       "file": "/data/apartments/regions/울산.json"
     },
@@ -170,7 +170,7 @@
       "key": "인천",
       "name": "인천광역시",
       "count": 1132,
-      "withFees": 1102,
+      "withFees": 1104,
       "file": "/data/apartments/regions/인천.json"
     },
     {
@@ -197,14 +197,14 @@
     {
       "key": "충청남",
       "name": "충청남도",
-      "count": 995,
+      "count": 996,
       "withFees": 984,
       "file": "/data/apartments/regions/충청남.json"
     },
     {
       "key": "충청북",
       "name": "충청북도",
-      "count": 792,
+      "count": 794,
       "withFees": 779,
       "file": "/data/apartments/regions/충청북.json"
     }
@@ -236,11 +236,11 @@
       "withFees": 11,
       "withCoordinates": 11,
       "householdBands": {
-        "under-300": 7,
+        "under-300": 6,
         "300-499": 2,
         "500-999": 2,
         "1000-1499": 0,
-        "over-1500": 0
+        "over-1500": 1
       },
       "file": "/data/apartments/maps/강원/고성군.json"
     },
@@ -334,11 +334,11 @@
       "province": "강원특별자치도",
       "district": "영월군",
       "label": "영월군",
-      "count": 15,
+      "count": 14,
       "withFees": 14,
-      "withCoordinates": 15,
+      "withCoordinates": 14,
       "householdBands": {
-        "under-300": 10,
+        "under-300": 9,
         "300-499": 5,
         "500-999": 0,
         "1000-1499": 0,
@@ -606,12 +606,12 @@
       "province": "경기도",
       "district": "광명시",
       "label": "광명시",
-      "count": 87,
+      "count": 89,
       "withFees": 82,
       "withCoordinates": 87,
       "householdBands": {
-        "under-300": 19,
-        "300-499": 9,
+        "under-300": 22,
+        "300-499": 8,
         "500-999": 21,
         "1000-1499": 17,
         "over-1500": 21
@@ -725,13 +725,13 @@
       "province": "경기도",
       "district": "부천소사구",
       "label": "부천소사구",
-      "count": 82,
+      "count": 84,
       "withFees": 80,
       "withCoordinates": 82,
       "householdBands": {
         "under-300": 32,
         "300-499": 13,
-        "500-999": 24,
+        "500-999": 26,
         "1000-1499": 12,
         "over-1500": 1
       },
@@ -1269,11 +1269,11 @@
       "province": "경기도",
       "district": "화성만세구",
       "label": "화성만세구",
-      "count": 91,
+      "count": 93,
       "withFees": 90,
       "withCoordinates": 91,
       "householdBands": {
-        "under-300": 14,
+        "under-300": 16,
         "300-499": 20,
         "500-999": 44,
         "1000-1499": 10,
@@ -2021,8 +2021,8 @@
       "withFees": 84,
       "withCoordinates": 85,
       "householdBands": {
-        "under-300": 36,
-        "300-499": 22,
+        "under-300": 35,
+        "300-499": 23,
         "500-999": 18,
         "1000-1499": 5,
         "over-1500": 4
@@ -2102,14 +2102,14 @@
       "province": "광주광역시",
       "district": "북구",
       "label": "북구",
-      "count": 268,
+      "count": 269,
       "withFees": 262,
       "withCoordinates": 268,
       "householdBands": {
         "under-300": 82,
         "300-499": 82,
         "500-999": 80,
-        "1000-1499": 15,
+        "1000-1499": 16,
         "over-1500": 9
       },
       "file": "/data/apartments/maps/광주/북구.json"
@@ -2171,7 +2171,7 @@
       "district": "달서구",
       "label": "달서구",
       "count": 245,
-      "withFees": 240,
+      "withFees": 241,
       "withCoordinates": 245,
       "householdBands": {
         "under-300": 55,
@@ -2256,7 +2256,7 @@
       "district": "수성구",
       "label": "수성구",
       "count": 267,
-      "withFees": 264,
+      "withFees": 265,
       "withCoordinates": 267,
       "householdBands": {
         "under-300": 121,
@@ -2527,11 +2527,11 @@
       "province": "부산광역시",
       "district": "사하구",
       "label": "사하구",
-      "count": 146,
+      "count": 155,
       "withFees": 139,
-      "withCoordinates": 146,
+      "withCoordinates": 147,
       "householdBands": {
-        "under-300": 80,
+        "under-300": 89,
         "300-499": 24,
         "500-999": 28,
         "1000-1499": 3,
@@ -2650,11 +2650,11 @@
       "withFees": 206,
       "withCoordinates": 212,
       "householdBands": {
-        "under-300": 87,
+        "under-300": 86,
         "300-499": 45,
         "500-999": 45,
         "1000-1499": 18,
-        "over-1500": 17
+        "over-1500": 18
       },
       "file": "/data/apartments/maps/서울/강남구.json"
     },
@@ -2664,7 +2664,7 @@
       "district": "강동구",
       "label": "강동구",
       "count": 143,
-      "withFees": 138,
+      "withFees": 139,
       "withCoordinates": 143,
       "householdBands": {
         "under-300": 64,
@@ -2681,7 +2681,7 @@
       "district": "강북구",
       "label": "강북구",
       "count": 56,
-      "withFees": 52,
+      "withFees": 54,
       "withCoordinates": 56,
       "householdBands": {
         "under-300": 26,
@@ -2697,13 +2697,13 @@
       "province": "서울특별시",
       "district": "강서구",
       "label": "강서구",
-      "count": 202,
+      "count": 203,
       "withFees": 199,
-      "withCoordinates": 202,
+      "withCoordinates": 203,
       "householdBands": {
         "under-300": 101,
         "300-499": 39,
-        "500-999": 31,
+        "500-999": 32,
         "1000-1499": 17,
         "over-1500": 14
       },
@@ -2854,8 +2854,8 @@
       "withFees": 135,
       "withCoordinates": 140,
       "householdBands": {
-        "under-300": 61,
-        "300-499": 31,
+        "under-300": 62,
+        "300-499": 30,
         "500-999": 36,
         "1000-1499": 8,
         "over-1500": 4
@@ -2867,12 +2867,12 @@
       "province": "서울특별시",
       "district": "서대문구",
       "label": "서대문구",
-      "count": 93,
+      "count": 94,
       "withFees": 89,
       "withCoordinates": 93,
       "householdBands": {
         "under-300": 41,
-        "300-499": 15,
+        "300-499": 16,
         "500-999": 25,
         "1000-1499": 8,
         "over-1500": 4
@@ -2885,7 +2885,7 @@
       "district": "서초구",
       "label": "서초구",
       "count": 174,
-      "withFees": 168,
+      "withFees": 169,
       "withCoordinates": 173,
       "householdBands": {
         "under-300": 77,
@@ -2970,7 +2970,7 @@
       "district": "영등포구",
       "label": "영등포구",
       "count": 179,
-      "withFees": 175,
+      "withFees": 176,
       "withCoordinates": 179,
       "householdBands": {
         "under-300": 93,
@@ -3055,7 +3055,7 @@
       "district": "중랑구",
       "label": "중랑구",
       "count": 126,
-      "withFees": 123,
+      "withFees": 124,
       "withCoordinates": 126,
       "householdBands": {
         "under-300": 71,
@@ -3088,11 +3088,11 @@
       "province": "울산광역시",
       "district": "남구",
       "label": "남구",
-      "count": 173,
+      "count": 174,
       "withFees": 168,
       "withCoordinates": 172,
       "householdBands": {
-        "under-300": 91,
+        "under-300": 92,
         "300-499": 34,
         "500-999": 37,
         "1000-1499": 9,
@@ -3139,14 +3139,14 @@
       "province": "울산광역시",
       "district": "울주군",
       "label": "울주군",
-      "count": 104,
+      "count": 105,
       "withFees": 103,
       "withCoordinates": 104,
       "householdBands": {
         "under-300": 30,
         "300-499": 30,
         "500-999": 37,
-        "1000-1499": 4,
+        "1000-1499": 5,
         "over-1500": 3
       },
       "file": "/data/apartments/maps/울산/울주군.json"
@@ -3156,11 +3156,11 @@
       "province": "울산광역시",
       "district": "중구",
       "label": "중구",
-      "count": 96,
+      "count": 98,
       "withFees": 90,
       "withCoordinates": 96,
       "householdBands": {
-        "under-300": 45,
+        "under-300": 47,
         "300-499": 24,
         "500-999": 24,
         "1000-1499": 2,
@@ -3242,7 +3242,7 @@
       "district": "미추홀구",
       "label": "미추홀구",
       "count": 113,
-      "withFees": 107,
+      "withFees": 108,
       "withCoordinates": 112,
       "householdBands": {
         "under-300": 31,
@@ -3276,7 +3276,7 @@
       "district": "서해구",
       "label": "서해구",
       "count": 134,
-      "withFees": 132,
+      "withFees": 133,
       "withCoordinates": 134,
       "householdBands": {
         "under-300": 45,
@@ -4078,8 +4078,8 @@
       "withFees": 85,
       "withCoordinates": 86,
       "householdBands": {
-        "under-300": 24,
-        "300-499": 26,
+        "under-300": 23,
+        "300-499": 27,
         "500-999": 30,
         "1000-1499": 5,
         "over-1500": 1
@@ -4095,8 +4095,8 @@
       "withFees": 40,
       "withCoordinates": 40,
       "householdBands": {
-        "under-300": 14,
-        "300-499": 14,
+        "under-300": 13,
+        "300-499": 15,
         "500-999": 10,
         "1000-1499": 2,
         "over-1500": 0
@@ -4217,8 +4217,8 @@
         "under-300": 82,
         "300-499": 45,
         "500-999": 74,
-        "1000-1499": 23,
-        "over-1500": 5
+        "1000-1499": 24,
+        "over-1500": 4
       },
       "file": "/data/apartments/maps/충청남/천안서북구.json"
     },
@@ -4227,11 +4227,11 @@
       "province": "충청남도",
       "district": "청양군",
       "label": "청양군",
-      "count": 5,
+      "count": 6,
       "withFees": 5,
       "withCoordinates": 5,
       "householdBands": {
-        "under-300": 3,
+        "under-300": 4,
         "300-499": 2,
         "500-999": 0,
         "1000-1499": 0,
@@ -4380,11 +4380,11 @@
       "province": "충청북도",
       "district": "제천시",
       "label": "제천시",
-      "count": 72,
+      "count": 73,
       "withFees": 71,
-      "withCoordinates": 72,
+      "withCoordinates": 73,
       "householdBands": {
-        "under-300": 16,
+        "under-300": 17,
         "300-499": 31,
         "500-999": 24,
         "1000-1499": 1,
@@ -4448,11 +4448,11 @@
       "province": "충청북도",
       "district": "청주서원구",
       "label": "청주서원구",
-      "count": 93,
+      "count": 94,
       "withFees": 91,
       "withCoordinates": 93,
       "householdBands": {
-        "under-300": 27,
+        "under-300": 28,
         "300-499": 17,
         "500-999": 35,
         "1000-1499": 11,
@@ -4514,30 +4514,30 @@
   ],
   "coordinateValidation": {
     "thresholdKm": 80,
-    "sourceCoordinates": 21795,
-    "validCoordinates": 21764,
-    "missingCoordinates": 2,
+    "sourceCoordinates": 21797,
+    "validCoordinates": 21766,
+    "missingCoordinates": 24,
     "malformedCoordinates": 0,
     "outOfBoundsCoordinates": 0,
     "districtCenterMissing": 0,
     "distanceInvalidCoordinates": 31,
     "invalidCoordinates": 31,
-    "excludedFromMap": 33,
+    "excludedFromMap": 55,
     "repeatedCoordinateGroups": 203,
     "repeatedCoordinateComplexes": 447,
     "suspiciousRepeatedCoordinateGroups": 2,
     "suspiciousRepeatedCoordinates": 18,
     "suspiciousRepeatedInvalidCoordinates": 17,
-    "orphanCoordinates": 823
+    "orphanCoordinates": 821
   },
   "feeHistory": {
     "discovery": "auto",
     "files": [
       {
-        "sourceDate": "20261113",
+        "sourceDate": "20261127",
         "fileName": "fee.xlsx",
-        "path": "data/kapt/raw/20261113/fee.xlsx",
-        "rows": 191845
+        "path": "data/kapt/raw/20261127/fee.xlsx",
+        "rows": 206051
       }
     ]
   }
