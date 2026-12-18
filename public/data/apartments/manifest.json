@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T10:41:06.248Z",
-  "sourceDate": "20261211",
+  "generatedAt": "2026-12-18T23:49:40.098Z",
+  "sourceDate": "20261218",
   "source": "K-apt 주간 일괄 공개자료",
   "units": {
     "fee": "원/m2",
@@ -38,38 +38,38 @@
   ],
   "latestMonth": "2026-11",
   "stats": {
-    "basicRows": 21828,
-    "areaRows": 91756,
-    "feeRows": 213126,
-    "complexes": 21837,
-    "sourceComplexes": 21828,
+    "basicRows": 21833,
+    "areaRows": 91793,
+    "feeRows": 217056,
+    "complexes": 21842,
+    "sourceComplexes": 21833,
     "excludedInvalidRegionComplexes": 0,
-    "complexesWithArea": 21469,
-    "complexesWithFees": 21447,
+    "complexesWithArea": 21472,
+    "complexesWithFees": 21450,
     "duplicateComplexes": 0,
     "benignDuplicateComplexes": 0,
     "duplicateFeeRows": 0,
     "supersededFeeRows": 0,
     "feeSourceFiles": 1,
     "areaConflicts": 0,
-    "feeRowsWithoutArea": 2057,
+    "feeRowsWithoutArea": 2085,
     "feeRowsWithoutComplex": 47,
     "invalidFeeMonths": 0,
-    "publishedFeeRows": 211063,
-    "publishableCandidates": 21393,
-    "freshPublishableComplexes": 21379,
+    "publishedFeeRows": 214965,
+    "publishableCandidates": 21400,
+    "freshPublishableComplexes": 21386,
     "retainedComplexes": 14,
     "publishableLimit": 9007199254740991,
-    "publishableComplexes": 21393,
-    "negativeAdjustmentValues": 2190,
+    "publishableComplexes": 21400,
+    "negativeAdjustmentValues": 2228,
     "districtFiles": 253
   },
   "index": "/data/apartments/index.json",
   "search": "/data/apartments/search.json",
   "searchMeta": {
     "file": "/data/apartments/search.json",
-    "count": 21837,
-    "withCoordinates": 21802,
+    "count": 21842,
+    "withCoordinates": 21807,
     "fields": [
       "c",
       "s",
@@ -121,7 +121,7 @@
     {
       "key": "광주",
       "name": "광주광역시",
-      "count": 938,
+      "count": 939,
       "withFees": 924,
       "file": "/data/apartments/regions/광주.json"
     },
@@ -142,15 +142,15 @@
     {
       "key": "부산",
       "name": "부산광역시",
-      "count": 1470,
+      "count": 1471,
       "withFees": 1421,
       "file": "/data/apartments/regions/부산.json"
     },
     {
       "key": "서울",
       "name": "서울특별시",
-      "count": 3204,
-      "withFees": 3126,
+      "count": 3205,
+      "withFees": 3128,
       "file": "/data/apartments/regions/서울.json"
     },
     {
@@ -170,14 +170,14 @@
     {
       "key": "인천",
       "name": "인천광역시",
-      "count": 1132,
-      "withFees": 1106,
+      "count": 1133,
+      "withFees": 1107,
       "file": "/data/apartments/regions/인천.json"
     },
     {
       "key": "전라남",
       "name": "전라남도",
-      "count": 780,
+      "count": 781,
       "withFees": 768,
       "file": "/data/apartments/regions/전라남.json"
     },
@@ -2056,11 +2056,11 @@
       "withFees": 261,
       "withCoordinates": 263,
       "householdBands": {
-        "under-300": 91,
+        "under-300": 90,
         "300-499": 77,
         "500-999": 70,
         "1000-1499": 19,
-        "over-1500": 6
+        "over-1500": 7
       },
       "file": "/data/apartments/maps/광주/광산구.json"
     },
@@ -2069,12 +2069,12 @@
       "province": "광주광역시",
       "district": "남구",
       "label": "남구",
-      "count": 165,
+      "count": 166,
       "withFees": 163,
-      "withCoordinates": 164,
+      "withCoordinates": 165,
       "householdBands": {
         "under-300": 69,
-        "300-499": 54,
+        "300-499": 55,
         "500-999": 38,
         "1000-1499": 4,
         "over-1500": 0
@@ -2392,13 +2392,13 @@
       "province": "부산광역시",
       "district": "금정구",
       "label": "금정구",
-      "count": 86,
+      "count": 87,
       "withFees": 85,
-      "withCoordinates": 86,
+      "withCoordinates": 87,
       "householdBands": {
         "under-300": 50,
         "300-499": 14,
-        "500-999": 13,
+        "500-999": 14,
         "1000-1499": 5,
         "over-1500": 4
       },
@@ -2818,7 +2818,7 @@
       "district": "동대문구",
       "label": "동대문구",
       "count": 128,
-      "withFees": 122,
+      "withFees": 123,
       "withCoordinates": 128,
       "householdBands": {
         "under-300": 57,
@@ -2937,7 +2937,7 @@
       "district": "송파구",
       "label": "송파구",
       "count": 164,
-      "withFees": 159,
+      "withFees": 160,
       "withCoordinates": 164,
       "householdBands": {
         "under-300": 67,
@@ -3055,13 +3055,13 @@
       "province": "서울특별시",
       "district": "중랑구",
       "label": "중랑구",
-      "count": 126,
+      "count": 127,
       "withFees": 124,
-      "withCoordinates": 126,
+      "withCoordinates": 127,
       "householdBands": {
         "under-300": 71,
         "300-499": 18,
-        "500-999": 21,
+        "500-999": 22,
         "1000-1499": 12,
         "over-1500": 4
       },
@@ -3208,11 +3208,11 @@
       "province": "인천광역시",
       "district": "계양구",
       "label": "계양구",
-      "count": 144,
+      "count": 145,
       "withFees": 136,
-      "withCoordinates": 143,
+      "withCoordinates": 144,
       "householdBands": {
-        "under-300": 56,
+        "under-300": 57,
         "300-499": 43,
         "500-999": 30,
         "1000-1499": 10,
@@ -3243,7 +3243,7 @@
       "district": "미추홀구",
       "label": "미추홀구",
       "count": 113,
-      "withFees": 109,
+      "withFees": 110,
       "withCoordinates": 112,
       "householdBands": {
         "under-300": 31,
@@ -3565,14 +3565,14 @@
       "province": "전라남도",
       "district": "영광군",
       "label": "영광군",
-      "count": 20,
+      "count": 21,
       "withFees": 20,
-      "withCoordinates": 20,
+      "withCoordinates": 21,
       "householdBands": {
         "under-300": 17,
         "300-499": 2,
         "500-999": 1,
-        "1000-1499": 0,
+        "1000-1499": 1,
         "over-1500": 0
       },
       "file": "/data/apartments/maps/전라남/영광군.json"
@@ -4515,8 +4515,8 @@
   ],
   "coordinateValidation": {
     "thresholdKm": 80,
-    "sourceCoordinates": 21835,
-    "validCoordinates": 21802,
+    "sourceCoordinates": 21840,
+    "validCoordinates": 21807,
     "missingCoordinates": 2,
     "malformedCoordinates": 0,
     "outOfBoundsCoordinates": 0,
@@ -4529,16 +4529,16 @@
     "suspiciousRepeatedCoordinateGroups": 2,
     "suspiciousRepeatedCoordinates": 20,
     "suspiciousRepeatedInvalidCoordinates": 19,
-    "orphanCoordinates": 826
+    "orphanCoordinates": 827
   },
   "feeHistory": {
     "discovery": "auto",
     "files": [
       {
-        "sourceDate": "20261211",
+        "sourceDate": "20261218",
         "fileName": "fee.xlsx",
-        "path": "data/kapt/raw/20261211/fee.xlsx",
-        "rows": 213126
+        "path": "data/kapt/raw/20261218/fee.xlsx",
+        "rows": 217056
       }
     ]
   }
